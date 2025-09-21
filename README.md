@@ -53,6 +53,10 @@ Event Manager adalah aplikasi yang memungkinkan pengguna untuk membuat, mengelol
 
 4. Buka [http://localhost:3000](http://localhost:3000) di browser Anda
 
+5. Login dengan kredensial berikut:
+   - **Username**: admin
+   - **Password**: admin123
+
 ## Struktur Proyek
 
 ```
